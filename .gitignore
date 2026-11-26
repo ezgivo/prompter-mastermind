@@ -1,0 +1,5 @@
+# Dependencies and local work files
+/plan/
+/CLAUDE.md
+/.claude/
+.DS_Store
