@@ -91,3 +91,9 @@ Run 7 · 2026-11-27 · claude.ai, English and Turkish planning, no files created
 - Passed: A1–A14, A16–A18, B1–B3, D1 (21 items). A16 was judged on the runner's content in chat; A7 on a retyped copy of the `status.js` fields.
 - Not applicable: A15 (2-step plan), C1–C5 (no build without file access).
 - Totals: 21 pass · 0 fail
+
+Run 8 · 2026-11-28 · Sonnet · plugin installed from GitHub, loaded with `--plugin-dir`; non-interactive English and Turkish planning, then a build of step 01 of the English plan
+- Passed: A1–A14, A17, A18, B1–B3, C1–C5, D1 (25 items). C4 and C5 checked in a browser at 375 px over a local server.
+- Not applicable: A15 (1-step plan).
+- Not verified: A16 (a non-interactive run cannot write under .claude/).
+- Totals: 25 pass · 0 fail · 1 not verified

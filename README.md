@@ -78,7 +78,8 @@ More reading is in [docs/resources.md](docs/resources.md), and the prompt-writin
 ## Tested with
 
 - Claude Code (Sonnet), 2026-11-27: 27 of 27 checks in [eval.md](skills/prompter-mastermind/eval.md) passed. claude.ai, 2026-11-27: 21 of 21 applicable checks passed.
-- Planning was tried in English and Turkish; the build step only in English. Not tested: other languages, planning with other models, installing from GitHub or with `npx`.
+- Installed from GitHub, 2026-11-28: the `claude plugin install` command (Claude Code 2.1.332) and the `npx skills add` command both installed the skill into a clean folder. The installed plugin passed 25 checks in a non-interactive run; one did not apply and the `/next` write was not verified (see Limits).
+- Planning was tried in English and Turkish; the build step only in English. Not tested: other languages, planning with other models.
 
 ## Contributing
 
