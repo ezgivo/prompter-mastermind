@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented in this file.
 
-## Unreleased
+## v0.1.0 - 2026-11-28
 
 - The `prompter-mastermind` skill: interview, spec, agent rules, step prompts, status page and the `/next` runner, with a chat-only fallback for claude.ai.
 - Eval checklist in `skills/prompter-mastermind/eval.md`.
