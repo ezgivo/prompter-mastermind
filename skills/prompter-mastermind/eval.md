@@ -76,3 +76,8 @@ Run 6 · 2026-11-27 · Sonnet · English sample, interactive, write under .claud
 - A16 passes: .claude/skills/next/SKILL.md written with `name: next` and `disable-model-invocation: true`.
 - Totals with run 5: 27 pass · 0 fail.
 - Note: non-interactive runs cannot write the runner, because Claude Code protects .claude/.
+
+Run 7 · 2026-11-27 · claude.ai, English and Turkish planning, no files created (all files shown in chat; checked from the pasted replies)
+- Passed: A1–A14, A16–A18, B1–B3, D1 (21 items). A16 was judged on the runner's content in chat; A7 on a retyped copy of the `status.js` fields.
+- Not applicable: A15 (2-step plan), C1–C5 (no build without file access).
+- Totals: 21 pass · 0 fail
