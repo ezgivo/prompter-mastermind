@@ -10,7 +10,7 @@ Turn a loosely told request into a plan that fresh agent sessions can carry out 
 Talk to the user in their language, short and plain, with a one-sentence explanation for any technical term. Use the language the user writes in; if unclear, ask once.
 
 Two kinds of files, two languages:
-- **Agent-facing files** (CLAUDE.md, step prompts, the runner skill, handoff notes) are written in English. English needs fewer tokens for the same meaning, and agents read them in every session.
+- **Agent-facing files** (CLAUDE.md, step prompts, the runner skill, handoff notes) are written in English, so every session and every collaborator reads the same wording.
 - **User-facing files** (PROJECT.md, step titles, open questions, the status page, reports) are written in the user's language.
 
 ## Why the structure looks like this
@@ -100,7 +100,7 @@ Don't overwrite an existing file without asking; show what would change in at mo
 - **Check:** every step has something the agent can run or look at (a test, a build, a screenshot vs a reference, a row count, a link check). The agent reports the command and a one-line result, with full output only for failures.
 - **Parallel steps:** steps with the same `after` can run in separate sessions at the same time. Tell the user which ones.
 - **Heavy output:** steps that produce a lot of output (big test suites, long logs, many web pages) tell the agent to use a subagent and keep only its summary.
-- **Tools:** list in PROJECT.md the MCP servers and CLIs the project needs, preferring CLIs. The user can turn off the rest for this project with `/mcp`.
+- **Tools:** list in PROJECT.md the MCP servers and CLIs the project needs, preferring CLIs. In Claude Code, the user can turn off the rest for this project with `/mcp`.
 - **Final check:** projects with 4 or more steps end with step `99`, an independent check in a fresh session on Sonnet. It compares the result with PROJECT.md and reports only correctness and requirement gaps, not style.
 
 ## 7. Reports
@@ -126,7 +126,7 @@ In the user's language, in at most 8 lines, tell the user:
 - how to run steps: open a new session (or `/clear`), then type `/next`; outside Claude Code, paste plan/prompts/01-….md instead
 - the first step and its model
 - the open questions
-- which MCP servers this project doesn't need, so they can turn them off with `/mcp`
+- in Claude Code only: which MCP servers this project doesn't need, so they can turn them off with `/mcp`
 
 ## Templates
 
@@ -261,7 +261,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;padding:20p
 #lanes{display:flex;gap:16px;overflow-x:auto;align-items:flex-start}.lane{flex:1;min-width:210px}
 .lane h2{margin:0 0 8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
 .step{background:#fff;border-left:6px solid var(--todo);border-radius:8px;padding:10px 12px;margin-bottom:10px;box-shadow:0 1px 2px #0002}
-.step.doing{border-color:var(--doing);outline:2px solid var(--doing)}.step.blocked{border-color:var(--blocked)}.step.done{border-color:var(--done);opacity:.7}
+.step.doing{border-color:var(--doing);outline:2px solid var(--doing);outline-offset:-2px}.step.blocked{border-color:var(--blocked)}.step.done{border-color:var(--done);opacity:.7}
 .step strong{display:block}.step small{color:var(--mute)}.step p{margin:6px 0 0;font-size:13px}
 aside section{background:#fff;border-radius:8px;padding:12px 14px;margin-bottom:14px}aside h3{margin:0 0 6px;font-size:14px}aside ul{margin:0;padding-left:18px}
 @media(max-width:800px){main{grid-template-columns:1fr}}

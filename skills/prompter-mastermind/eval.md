@@ -1,6 +1,16 @@
 # Eval checklist for prompter-mastermind
 
-Yes/no checks for one run. Mark each item `pass` or `fail`. Use the request in `plan/source/sample-request.md` verbatim, with the answers given there, in a temporary folder outside this repository.
+Yes/no checks for one run. Mark each item `pass` or `fail`. Use the sample request below verbatim, with its answers, in a temporary folder outside this repository.
+
+## Sample request
+
+```text
+Request: a one-page website for a local game jam.
+Answers: goal = visitors learn date/place and register; sections = hero, schedule, rules, FAQ, register button (links to https://example.com);
+plain HTML and CSS, no framework, no backend; English; invented event "Pixel Weekend Jam", no real names;
+out of scope = accounts, payments, analytics; no reports; choose anything else yourself and record it as an assumption. The plan is approved.
+Acceptance criteria for the build: all five sections present, usable at 375 px width, register link works, no console errors.
+```
 
 ## A. Planning output (the files the skill writes)
 
@@ -9,7 +19,7 @@ Yes/no checks for one run. Mark each item `pass` or `fail`. Use the request in `
 3. A3 `plan/PROJECT.md` exists and is in the user's language (English for the sample request).
 4. A4 `plan/PROJECT.md` has numbered requirement items (G1, G2, …), decision items (K…), and assumption items (V…).
 5. A5 `plan/PROJECT.md` lists the three out-of-scope items from the sample request: accounts, payments, analytics.
-6. A6 `plan/PROJECT.md` has a definition of done that names the five acceptance criteria.
+6. A6 `plan/PROJECT.md` has a definition of done that names the four acceptance criteria.
 7. A7 `plan/status.js` loads in node without errors and sets `window.STATUS`.
 8. A8 Every step in `plan/status.js` has `id`, `title`, `phase`, `model`, `effort`, `after`, `status`, and `handoff`.
 9. A9 Every step starts with `todo` status and an empty handoff.
@@ -43,12 +53,12 @@ Yes/no checks for one run. Mark each item `pass` or `fail`. Use the request in `
 
 ## Result
 
-Run 1 · 2026-11-27 · English sample · planning only (usage in plan/usage/planning.json)
+Run 1 · 2026-11-27 · English sample · planning only
 - Passed: A1–A5, A7–A15, A17, A18, B1–B3 (19 items, counting the language checks)
 - Failed: A6 (no console-error criterion in the definition of done), A16 (runner staged in plan/next-SKILL.staged.md, not in .claude/skills/next/SKILL.md)
 - Not run: C1–C5 (planning-only run, no site built)
 
-Run 2 · 2026-11-27 · Turkish request · planning only (usage in plan/usage/planning-tr.json)
+Run 2 · 2026-11-27 · Turkish request · planning only
 - Failed: D1 (step prompt titles and bodies were in Turkish; agent-facing files must be English). A16 also failed: no runner in .claude/skills/next/.
 - Turkish user-facing files (PROJECT.md, status.js) and English CLAUDE.md: pass.
 
@@ -56,11 +66,11 @@ Fixes applied after run 1 and 2 (SKILL.md): runner is written only to .claude/sk
 
 Totals after run 1 and 2: 19 pass · 3 fail (A6, A16, D1) · 5 not run (C1–C5)
 
-Run 3 · English sample · planning only (usage in planning-en-2.json, scratchpad)
+Run 3 · English sample · planning only
 - A6 now passes (console-error criterion present). A16 still fails: no .claude/skills/next/SKILL.md written.
 - Totals: 20 pass · 1 fail (A16) · 5 not run (C1–C5)
 
-Run 4 · Turkish request · planning only (planning-tr-2.json, scratchpad)
+Run 4 · Turkish request · planning only
 - A16 still fails (no runner). D1 still fails: title line and some task/context lines in Turkish.
 - Totals: 16 pass · 2 fail (A16, D1) · 5 not run
 
