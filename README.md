@@ -6,6 +6,12 @@ Describe a project once, and get a written plan that fresh Claude sessions can b
 
 *The screenshot uses illustrative step states (done, doing, todo), not from a real run.*
 
+## When to use it
+
+Use it for work that takes several sessions or days, that you will leave and pick up later, that involves teamwork, or that someone else may take over. Each step is small, has its own check and leaves a handoff note, so progress is designed to stay easy to follow and manage, and work can be handed over between people.
+
+Skip it for small, one-session tasks: planning adds tokens there (see Limits).
+
 ## Install
 
 In your terminal (Claude Code 2.1.292 or later):
