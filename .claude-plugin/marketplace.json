@@ -1,0 +1,12 @@
+{
+  "name": "prompter-mastermind",
+  "description": "Marketplace for the prompter-mastermind skill.",
+  "owner": { "name": "ezgivo", "url": "https://github.com/ezgivo" },
+  "plugins": [
+    {
+      "name": "prompter-mastermind",
+      "source": "./",
+      "description": "Plan a project before building it: spec, agent rules, step prompts and a status page."
+    }
+  ]
+}

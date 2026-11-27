@@ -1,0 +1,9 @@
+{
+  "name": "prompter-mastermind",
+  "description": "Interviews you about a project, then writes a spec, short agent rules, one prompt per step and a live status page.",
+  "author": { "name": "ezgivo", "url": "https://github.com/ezgivo" },
+  "homepage": "https://github.com/ezgivo/prompter-mastermind",
+  "repository": "https://github.com/ezgivo/prompter-mastermind",
+  "license": "MIT",
+  "keywords": ["planning", "prompts", "skill", "project-setup"]
+}
