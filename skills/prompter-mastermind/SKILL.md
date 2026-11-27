@@ -78,6 +78,7 @@ Rules:
 - If there is a better or cheaper way, suggest it once and let the user decide.
 - Research now only if a decision in this session depends on current facts, with at most 3 searches. Otherwise make the research its own step on a cheaper model.
 - Stop when no open question would change the result.
+- Turn each acceptance criterion the user gives into a checkable item in the definition of done (for example: "no console errors", "usable at 375 px").
 
 ## 4. Plan and approval
 Design the steps using the rules in section 6. Then:
@@ -89,6 +90,7 @@ Use a Whiteboard only if the user asks for one in this project. STATUS.html stay
 
 ## 5. Write the files
 Don't overwrite an existing file without asking; show what would change in at most 10 lines. If CLAUDE.md already exists, add the sections below instead of replacing it. If the repo has AGENTS.md, put `@AGENTS.md` at the top of CLAUDE.md instead of duplicating its content. Write each file once, and don't paste file contents into chat.
+**Mandatory:** write the runner to `.claude/skills/next/SKILL.md` (create the folder), using its template below. The plan is not complete without this file. Never put it anywhere else, such as under plan/, and never leave it as a staged copy.
 
 ## 6. Step design
 - **Size:** one step is one clear output that finishes in one fresh session without compaction. Merge tiny steps, because every session has a fixed start-up cost.
@@ -186,8 +188,9 @@ In the user's language, at most about 150 lines, with plain, measurable sentence
 ```
 
 ### plan/prompts/<id>-<slug>.md
+Write every line of a prompt file in English, including the title line, the context, and the checks, even when the user writes in another language. Only PROJECT.md, the step titles in status.js, and the STATUS.html labels follow the user's language.
 ```markdown
-# <id> · <step title in the user's language>
+# <id> · <step title in English>
 Model: <haiku|sonnet|opus> · Effort: <low|medium|high> · After: <ids or —> · Mode: <direct|plan-first>
 
 <context>Why this step exists, in 1–2 sentences. Read: plan/PROJECT.md items <G…, K…>; handoffs of <ids> in plan/status.js. If CLAUDE.md is not already loaded, read it first.</context>
